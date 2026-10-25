@@ -1,0 +1,41 @@
+StoreID,StoreName,State,City,OutletType,Region
+S1017,Store_1017,Tamil Nadu,Coimbatore,Hypermarket,South
+S1004,Store_1004,Maharashtra,Nagpur,Supermarket,West
+S1026,Store_1026,Gujarat,Ahmedabad,Convenience,West
+S1036,Store_1036,Punjab,Ludhiana,Hypermarket,North
+S1030,Store_1030,Rajasthan,Jaipur,Supermarket,North
+S1006,Store_1006,Karnataka,Bengaluru,Hypermarket,South
+S1027,Store_1027,Gujarat,Ahmedabad,Convenience,West
+S1009,Store_1009,Karnataka,Mysuru,Hypermarket,South
+S1022,Store_1022,West Bengal,Kolkata,Convenience,East
+S1025,Store_1025,West Bengal,Howrah,Hypermarket,East
+S1012,Store_1012,Delhi,New Delhi,Convenience,North
+S1035,Store_1035,Telangana,Hyderabad,Hypermarket,South
+S1010,Store_1010,Karnataka,Mangalore,Convenience,South
+S1011,Store_1011,Karnataka,Mangalore,Convenience,South
+S1029,Store_1029,Gujarat,Surat,Convenience,West
+S1031,Store_1031,Rajasthan,Jaipur,Hypermarket,North
+S1020,Store_1020,Uttar Pradesh,Kanpur,Hypermarket,North
+S1000,Store_1000,Maharashtra,Mumbai,Convenience,West
+S1001,Store_1001,Maharashtra,Mumbai,Hypermarket,West
+S1005,Store_1005,Maharashtra,Nagpur,Hypermarket,West
+S1003,Store_1003,Maharashtra,Pune,Convenience,West
+S1032,Store_1032,Rajasthan,Jodhpur,Supermarket,North
+S1034,Store_1034,Telangana,Hyderabad,Supermarket,South
+S1019,Store_1019,Uttar Pradesh,Lucknow,Hypermarket,North
+S1002,Store_1002,Maharashtra,Pune,Hypermarket,West
+S1028,Store_1028,Gujarat,Surat,Convenience,West
+S1021,Store_1021,Uttar Pradesh,Kanpur,Convenience,North
+S1014,Store_1014,Tamil Nadu,Chennai,Convenience,South
+S1015,Store_1015,Tamil Nadu,Chennai,Supermarket,South
+S1016,Store_1016,Tamil Nadu,Coimbatore,Hypermarket,South
+S1033,Store_1033,Rajasthan,Jodhpur,Convenience,North
+S1013,Store_1013,Delhi,New Delhi,Hypermarket,North
+S1037,Store_1037,Punjab,Ludhiana,Convenience,North
+S1023,Store_1023,West Bengal,Kolkata,Hypermarket,East
+S1007,Store_1007,Karnataka,Bengaluru,Hypermarket,South
+S1008,Store_1008,Karnataka,Mysuru,Convenience,South
+S1024,Store_1024,West Bengal,Howrah,Convenience,East
+S1038,Store_1038,Punjab,Amritsar,Supermarket,North
+S1018,Store_1018,Uttar Pradesh,Lucknow,Hypermarket,North
+S1039,Store_1039,Punjab,Amritsar,Supermarket,North
