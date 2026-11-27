@@ -40,7 +40,7 @@ Star schema with one fact table and four dimensions, connected by one-to-many re
 | **DIM_OUTLET** | Store, city, state, region, outlet type |
 | **CUS_INFO** | Customer type and payment type |
 
-![Data model](screenshots/[your-data-model-screenshot].png)
+![Data model](screenshots/StarSchema_Diagram_of_Data.PNG)
 
 ## DAX Measures
 
