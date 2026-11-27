@@ -1,108 +1,78 @@
-# Indian-retail-performance-analysis-using-excel
-Excel-based Indian Retail Performance Analysis
+# Indian Retail Performance Analysis | Excel, Power Pivot, DAX
 
-## 📊 Project Overview
+A single-page interactive Excel dashboard on Indian retail sales, built on a Power Pivot star schema. It tracks sales, profit, discounts and store performance.
 
-This project focuses on analyzing retail sales data using **Microsoft Excel** and **Power Pivot** to build a clean data model and an insight-driven, single-page dashboard. The dashboard provides a holistic view of sales performance, profitability, customer behavior, and product-level insights.
+![Dashboard](screenshots/[your-dashboard-screenshot].png)
 
-The goal of the project is to demonstrate practical data modeling, KPI creation, and business-focused analysis using Excel — similar to real-world retail analytics scenarios.
+## Project Overview
 
----
+I built this to practise the full analyst workflow in Excel: modelling the data, writing DAX measures, and turning them into a dashboard someone could use. I wanted to answer:
 
-## 🎯 Objective
+- Which categories and products drive sales and profit?
+- Do discounts help or hurt profit margins?
+- How do stores and regions compare?
+- How do sales change over the year?
 
-* Analyze overall sales and profit performance
-* Identify profitable and low-performing products
-* Understand sales trends over time
-* Evaluate discount impact on profitability
-* Provide actionable business insights through a single dashboard
+## Key Findings
 
----
+- **Dairy and Grocery drive 54% of sales and profit.** Margin is about 37% in every category, so differences between categories come from volume, not margin.
+- **Discounts cut margin without selling more.** Margin falls from 38% with no discount to 27% at 15% off, while units per invoice stay at about 1.45. Only 15% of invoices were discounted, costing ₹14K (1.2% of gross sales).
+- **Store performance is even.** North holds 35% of sales and East 10%, but sales per store are almost the same (about ₹29K), so regional gaps come from the number of stores (14 in North vs 4 in East).
+- **Sales are steady through 2024**, from ₹91K (Feb) to ₹107K (Aug), with no strong seasonal swing.
 
-## 🛠 Tools & Technologies Used
+Overall: net sales ₹11.58 lakh, profit ₹4.31 lakh, margin 37.2%, 8,000 invoices.
 
-* Microsoft Excel
-* Power Pivot (Data Model)
-* PivotTables & PivotCharts
-* Excel Slicers
-* DAX (basic calculated measures)
+## Dataset
 
----
+- **Source:** [name and link]
+- **Size:** 8,000 invoices, 40 stores in 8+ states, 105 products in 6 categories, Jan to Dec 2024
+- Sample retail data for learning purposes. No real customer or confidential business data.
 
-## 🗂 Data Model Overview
+## Data Model
 
-The project follows a **star schema** design:
+Star schema with one fact table and four dimensions, connected by one-to-many relationships.
 
-### Fact Table
+| Table | Contents |
+| --- | --- |
+| **FACT_SALES** | Quantity, price, discounts, net sales, cost, profit |
+| **DIM_DATE** | Day, month, quarter, year |
+| **DIM_ITEM** | SKU, item name, category, subcategory |
+| **DIM_OUTLET** | Store, city, state, region, outlet type |
+| **CUS_INFO** | Customer type and payment type |
 
-* **FACT_SALES**: Transaction-level sales data including quantity, pricing, discounts, net sales, cost, and profit.
+![Data model](screenshots/[your-data-model-screenshot].png)
 
-### Dimension Tables
+## DAX Measures
 
-* **DIM_DATE**: Date attributes (day, month, quarter, year, weekend/holiday)
-* **DIM_ITEM**: Product details (SKU, item name, category, subcategory, cost)
-* **DIM_OUTLET**: Store details (outlet, city, state, region, outlet type)
-* **CUS_INFO**: Customer and payment information
+| Measure | Formula |
+| --- | --- |
+| Profit Margin % | `SUM(Profit) / SUM(Net Sales)` |
+| [Net Sales] | [your formula] |
+| [Avg Discount %] | [your formula] |
 
-Relationships are built using one-to-many relationships from dimensions to the fact table.
+## Dashboard Features
 
----
+- KPI cards: net sales, profit, quantity, invoices, average discount %, profit margin %
+- Sales and profit trends over time
+- Top and bottom products by profit
+- Store-level sales (map and charts)
+- Discount vs profitability
+- Slicers for time, category, subcategory, store and customer type
 
-## 📌 Key KPIs Calculated
+## Limitations
 
-* Total Net Sales
-* Total Profit
-* Total Quantity Sold
-* Total Invoices
-* Average Discount Percentage
-* Profit Margin Percentage
+- The data looks synthetic: cost is a fixed 62% of price, so margins are the same everywhere and can't separate products
+- Each customer appears in only one invoice, and each invoice has one product, so repeat-customer and basket analysis aren't possible
+- One year of data, so seasonality can't be compared across years
 
-**Profit Margin % Formula:**
+## Tools
 
-> SUM(Profit) / SUM(Net Sales)
+Microsoft Excel · Power Pivot · PivotTables and PivotCharts · Slicers · DAX
 
----
+## Repository Contents
 
-## 📈 Dashboard Highlights
+- `INDIAN_RETAIL_PERFORMANCE_ANALYSIS.xlsx`: the dashboard
+- `data/`: fact and dimension tables (CSV)
+- `screenshots/`: dashboard and data model images
 
-The dashboard is designed as a **single-page executive view** and includes:
-
-* KPI summary cards for quick performance overview
-* Sales & profit trends over time
-* Product profitability analysis (top & bottom items)
-* Category and item-level performance using slicers
-* Outlet-level sales contribution (map & charts)
-* Discount vs profitability analysis
-
-Visuals are fully interactive using slicers for time, category, subcategory, outlet, and customer type.
-
----
-
-## 💡 Key Business Insights Enabled
-
-* Identify high-revenue but low-margin products
-* Spot top-performing and underperforming SKUs
-* Understand seasonal sales patterns
-* Analyze the impact of discounts on profit margins
-* Compare outlet-level performance
-
----
-
-## 📁 Repository Contents
-
-* `INDIAN_RETAIL_PERFORMANCE_ANALYSIS.xlsx` – Main Excel dashboard file
-* `data/` – Cleaned fact and dimension tables (CSV)
-* `screenshots/` – Dashboard and Data model snapshots
-* `README.md` – Project documentation
-
----
-
-## 📌 Notes
-
-* Dataset used is a sample retail dataset for learning and demonstration purposes
-* No real customer or confidential business data is included
-
----
-
-⭐ *This project demonstrates practical Excel-based data analytics, data modeling, and dashboard storytelling skills suitable for entry-level to intermediate data analyst roles.*
-
+*Best opened in Excel for Windows, since the data model uses Power Pivot.*
