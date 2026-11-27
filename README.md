@@ -2,7 +2,7 @@
 
 A single-page interactive Excel dashboard on Indian retail sales, built on a Power Pivot star schema. It tracks sales, profit, discounts and store performance.
 
-![Dashboard](screenshots/[your-dashboard-screenshot].png)
+![Dashboard](screenshots/IRP_Dashboard_Screenshot.PNG)
 
 ## Project Overview
 
